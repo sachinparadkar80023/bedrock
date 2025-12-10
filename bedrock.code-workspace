@@ -1,0 +1,50 @@
+{
+	"folders": [
+		{
+			"path": "../tf-demo-aws"
+		},
+		{
+			"path": "../multi-container-app"
+		},
+		{
+			"path": "../musician-app"
+		},
+		{
+			"path": "../nodeJsApp"
+		},
+		{
+			"path": "../containerize-and-deploy-Java-app-to-Azure"
+		},
+		{
+			"path": "../AWS_EKS_demo-main"
+		},
+		{
+			"path": "../userprofile1"
+		},
+		{
+			"path": "../react-mysql"
+		},
+		{
+			"path": "../s3-deploy"
+		},
+		{
+			"path": "../file-processing-workflow"
+		},
+		{
+			"path": "../kinesisZeroToHero-main"
+		},
+		{
+			"path": "../terraform-course-main"
+		},
+		{
+			"path": "../Terraform_AWS"
+		},
+		{
+			"path": "../terraform-modules"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {}
+}
